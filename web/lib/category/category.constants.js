@@ -1,0 +1,17 @@
+import { GIZMO_ROTATE, GIZMO_TRANSLATE } from "../gizmo/gizmo.constants.js";
+export const CATEGORY_TRIGGER = '[data-testid="load3d-category-menu"]';
+export const POPOVER = '[data-slot="popover-content"]';
+export const ITEM_ATTRIBUTE = "data-rig-item";
+export const OBSERVE_OPTIONS = { childList: true, subtree: true };
+export const BUTTON_CLASS = "relative inline-flex cursor-pointer touch-manipulation appearance-none items-center justify-center rounded-md border-none font-inter text-sm font-medium whitespace-nowrap transition-colors text-foreground shrink-0 gap-1.5 px-2 py-1";
+export const ACTIVE_ITEM_CLASSES = ["bg-muted", "hover:bg-muted", "focus-visible:bg-muted"];
+export const IDLE_ITEM_CLASSES = ["bg-transparent", "hover:bg-accent", "focus-visible:bg-accent"];
+export const OVERLAY_STYLE = "position:absolute;left:0;top:0;right:0;bottom:0;z-index:5;";
+export const SEPARATOR_CLASS = "mx-1 h-5 w-px shrink-0 bg-border";
+export const MODE_ICONS = { [GIZMO_TRANSLATE]: "move", [GIZMO_ROTATE]: "rotate-3d" };
+export const CHEVRON_HTML = '<i class="icon-[lucide--chevron-down]"></i>';
+export const COMPACT_ICON_HTML = '<i class="icon-[lucide--network]" data-compact style="display:none"></i>';
+export const POPOVER_ATTRIBUTE = "data-rig-popover";
+export const POPOVER_STYLE = "position:fixed;z-index:2000;";
+export const POPOVER_CLASS = "flex min-w-40 flex-col gap-1 rounded-lg border border-border bg-popover p-1.5 text-popover-foreground shadow-md";
+export const ENTRY_CLASS = `${BUTTON_CLASS} w-full justify-start bg-transparent hover:bg-accent`;
